@@ -1,2 +1,2 @@
-# linux_by_example_project
+# MeGlass
 MCI DiBSE Jahrgang 2021 - Methoden der Softwareentwicklung 2
